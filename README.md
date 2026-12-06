@@ -40,7 +40,7 @@ Detalhes do processo, dos passos e das armadilhas em [SKILL.md](SKILL.md).
 Clone na pasta de skills do Claude Code, para usar em todos os projetos:
 
 ```powershell
-git clone <url deste repositório> "$HOME\.claude\skills\produzir-video-tutorial"
+git clone https://github.com/gabrabra/produzir-video-tutorias.git "$HOME\.claude\skills\produzir-video-tutorial"
 cd "$HOME\.claude\skills\produzir-video-tutorial\scripts"
 npm install
 ```
