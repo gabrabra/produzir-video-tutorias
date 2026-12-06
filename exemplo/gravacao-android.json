@@ -1,0 +1,21 @@
+{
+  "_nota": "Modelo de passos para executar-roteiro.js. Os rótulos de 'toca' são exemplos: descubra os reais com 'node bs.js textos' na tela do sistema. Use só usuário e dados fictícios.",
+  "videos": {
+    "1": [
+      { "abre": "https://sistema-de-teste.exemplo.gov.br", "espera": 6 },
+      { "toca": "Novo pedido", "espera": 3 },
+      { "toca": "Iluminação pública", "espera": 2.5 },
+      { "toca": "Assunto", "espera": 1.5 },
+      { "cola": "Iluminação pública apagada na rua de teste", "espera": 1.5 },
+      { "toca": "Descrição", "espera": 1 },
+      { "cola": "Exemplo fictício para o vídeo de demonstração.", "espera": 2 },
+      { "rola": "baixo", "espera": 1.5 },
+      { "toca": "Enviar", "espera": 6 }
+    ],
+    "2": [
+      { "_nota": "Exemplo WhatsApp: 'digita' escreve e envia (só ASCII); 'digitaCola' aceita acento.", "digita": "oi", "espera": 9 },
+      { "toca": "Menu", "espera": 4.5 },
+      { "tocaxy": [450, 732], "nota": "campo de categoria", "espera": 1.8 }
+    ]
+  }
+}

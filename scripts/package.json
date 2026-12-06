@@ -1,0 +1,9 @@
+{
+  "name": "produzir-video-tutorial-scripts",
+  "private": true,
+  "description": "Scripts da skill produzir-video-tutorial. CommonJS, para funcionar mesmo dentro de um projeto com \"type\": \"module\".",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.51.0"
+  }
+}

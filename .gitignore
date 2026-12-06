@@ -1,0 +1,25 @@
+# Pasta de trabalho e mídia: ficam fora do repositório
+trabalho/
+gravacoes/
+norm/
+analise/
+planos/
+vozes/
+cartelas/
+ensaio/
+capturas/
+*.mp4
+*.webm
+*.mp3
+*.wav
+*.png
+!docs/**/*.png
+
+# Login e segredos
+sessao*.json
+estado*.json
+credenciais*
+*.env
+.env*
+
+node_modules/

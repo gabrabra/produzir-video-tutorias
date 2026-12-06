@@ -1,0 +1,52 @@
+{
+  "_nota": "Modelo para gravar-web.js. Descubra os textos reais da tela com --ensaio. Use só usuário de teste e dados fictícios; senha e e-mail vêm de variáveis de ambiente ({{env:...}}), nunca do JSON.",
+  "base": "https://sistema-de-teste.exemplo.gov.br",
+  "navegador": "msedge",
+  "largura": 1280,
+  "altura": 720,
+  "idioma": "pt-BR",
+  "corClique": "#F5A028",
+  "sessao": "sessao.json",
+  "videos": [
+    {
+      "id": 1,
+      "nome": "video1",
+      "_nota1": "Vídeo 1 começa sem login e guarda a sessão no fim, para os próximos vídeos já começarem logados.",
+      "usarSessao": false,
+      "salvarSessao": true,
+      "passos": [
+        { "ir": "/", "pausa": 1800, "marca": "inicio" },
+        { "clicar": "Entrar", "pausa": 1800, "marca": "login" },
+        { "digitar": { "rotulo": "Usuário" }, "texto": "{{env:VIDEO_USUARIO}}" },
+        { "digitar": { "sel": "input[type=password]" }, "texto": "{{env:VIDEO_SENHA}}", "atraso": 25 },
+        { "clicar": { "papel": "button", "nome": "Entrar", "exato": true }, "pausa": 3000, "marca": "painel" },
+        { "apontar": "Pedidos novos", "pausa": 2000 },
+        { "apontar": "Prazo vencendo", "pausa": 2200 },
+        { "clicar": { "papel": "link", "nome": "Pedidos" }, "pausa": 2000, "marca": "busca" },
+        { "digitar": { "placeholder": "Buscar" }, "texto": "iluminação", "pausa": 1800 },
+        { "digitar": { "placeholder": "Buscar" }, "texto": "", "limpar": true, "pausa": 1200 },
+        { "clicar": { "dentro": "tr", "comTexto": "TESTE-0001", "papel": "button", "nome": "Ver detalhes" }, "pausa": 2500, "marca": "detalhe" },
+        { "rolar": 700, "pausa": 1500 },
+        { "clicar": { "papel": "button", "nome": "Fechar", "ultimo": true }, "pausa": 1200 },
+        { "marca": "fim" }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "video2",
+      "usarSessao": true,
+      "passos": [
+        { "ir": "/pedidos", "pausa": 1500, "marca": "inicio" },
+        { "clicar": { "dentro": "tr", "comTexto": "TESTE-0001", "papel": "button", "nome": "Ver detalhes" }, "pausa": 2500 },
+        { "clicar": { "papel": "button", "nome": "Responder" }, "pausa": 2000, "marca": "responder" },
+        { "apontar": "Adicionar arquivo", "pausa": 600 },
+        { "_nota": "Arquivo fictício, no mesmo diretório deste JSON.", "anexar": "documento-ficticio.pdf", "marca": "anexo" },
+        { "clicar": { "sel": ".ProseMirror, [contenteditable=true], textarea", "ultimo": true }, "pausa": 300 },
+        { "escrever": "Prezada Maria,\n\nO serviço foi concluído em 03/12/2026.\n\nAtenciosamente,\nEquipe de Teste", "atraso": 22, "pausa": 1500 },
+        { "clicar": { "papel": "button", "nome": "Enviar resposta" }, "pausa": 3000, "marca": "enviado" },
+        { "esperarTexto": "Resposta enviada" },
+        { "marca": "fim" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "_nota": "Modelo. Troque títulos, falas e trechos. Os tempos dos trechos (s) vêm da análise da gravação (eventos.js e folha.ps1). Copie para <trabalho>\roteiro.json.",
+  "estilo": "Fale em português do Brasil, nunca em português de Portugal. Use sotaque neutro, sem marcas regionais: nada de sotaque nordestino, carioca, paulista ou gaúcho. Soe como uma apresentadora de vídeo institucional explicando o sistema a servidores públicos: voz calma, simpática e clara, ritmo tranquilo, com pausas naturais, sem soar robótica.",
+  "rodape": "Sistema de Exemplo  |  Vídeo de treinamento",
+  "cores": { "fundo1": "#093D8C", "fundo2": "#041E4E", "destaque": "#F5A028" },
+  "formato": { "largura": 1280, "altura": 720 },
+  "conferir": [],
+  "videos": [
+    {
+      "id": 1,
+      "saida": "1 - Primeiro acesso.mp4",
+      "capitulos": [
+        {
+          "titulo": "Vídeo 1 · Primeiro acesso",
+          "texto": "Entre com o seu usuário e a sua senha na tela de login.",
+          "fala": "Olá! Este vídeo mostra o primeiro acesso ao sistema. Para entrar, clique em Entrar e use o seu usuário e a sua senha.",
+          "trechos": [["video1.mp4", 0, 18]]
+        },
+        {
+          "titulo": "O painel",
+          "texto": "O painel resume os pedidos: novos, em andamento e com prazo vencendo.",
+          "fala": "Depois do login, a gente chega ao painel. Aqui ficam os números do dia: os pedidos novos, os que estão em andamento e os que estão com o prazo perto de vencer.",
+          "trechos": [["video1.mp4", 18, 41]]
+        },
+        {
+          "titulo": "Buscar um pedido",
+          "texto": "Digite o número ou uma palavra do assunto na busca.",
+          "fala": "Para achar um pedido, é só digitar o número ou uma palavra do assunto na busca. A lista vai filtrando enquanto você escreve.",
+          "trechos": [["video1.mp4", 41, 60], ["video1.mp4", 60, 72, "fixo"]]
+        }
+      ],
+      "final": {
+        "titulo": "Pronto!",
+        "texto": "No próximo vídeo: como responder um pedido.",
+        "fala": "Pronto! Agora você já sabe entrar e achar os seus pedidos. No próximo vídeo, a gente mostra como responder."
+      }
+    }
+  ]
+}
